@@ -1,0 +1,24 @@
+a {
+  text-decoration: none;
+  color: #64b5f6;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #90caf9;
+}
+
+button {
+  background-color: #404040;
+  border-color: #555555;
+  color: #ffffff;
+}
+
+button:hover {
+  background-color: #555555;
+  border-color: #666666;
+}
+
+.container {
+  background-color: #1a1a1a;
+}
